@@ -1,16 +1,34 @@
-# football_trivia
+# Football Trivia Duel ⚽
 
-A new Flutter project.
+A fast-paced football trivia game built with Flutter. Test your knowledge of clubs, players, history, rules, World Cup moments, and more.
+
+## Features
+
+- **110+ questions** across 6 categories (Clubs, Players, History, Rules, World Cup, General)
+- **Timed rounds** — 15 seconds per question with score bonus for speed
+- **Quick Play** mode — 7 random questions per match
+- **Instant feedback** — see correct/wrong answers right away
+- **Green pitch theme** with gold accents
+
+## Coming Soon
+
+- [ ] 1v1 mode (vs AI)
+- [ ] Daily Challenge
+- [ ] Online multiplayer (Firebase)
+- [ ] Leaderboards & ranks
+- [ ] Ads & IAP monetization
+
+## Tech Stack
+
+- **Framework:** Flutter / Dart
+- **State management:** ChangeNotifier
+- **Platform:** Android (iOS tbd)
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+```bash
+flutter pub get
+flutter run
+```
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Requires Flutter 3.27+ and an Android SDK setup.
